@@ -28,6 +28,8 @@ python scripts/build_2026_data.py   # 2025年度が土台
 python scripts/build_2023_data.py   # 2024年度が土台
 python scripts/build_2022_data.py   # 2024年度が土台
 python scripts/build_2021_data.py   # 2022年度が土台
+python scripts/backfill_missing_offerings.py
+python scripts/sync_term_types.py
 python scripts/validate_data.py
 ```
 
